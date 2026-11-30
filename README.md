@@ -191,7 +191,7 @@ IEEE Trans. on Software Engineering vol. 35, no. 3, pp. 407-429, May-June 2009.
 [Automated unit testing](5-concolic-testing/lec36.automated_unit_testing-v2.pptx) 
 [[pdf]](5-concolic-testing/lec36.automated_unit_testing-v2.pdf)
 
-- Homework 6: Automated testing of TCAS by applying CROWN 
+- Homework 6: [Automated testing of TCAS by applying CROWN (due Dec 10)](https://klms.kaist.ac.kr/mod/assign/view.php?id=1310359)
 
 - Dec 2: [Unit-level concolic testing: Busybox ls example](5-concolic-testing/lec37-ls-unit-testing-v4.pptx) [[pdf]](5-concolic-testing/lec37-ls-unit-testing-v4.pdf)
 
@@ -212,5 +212,5 @@ IEEE Trans. on Software Engineering vol. 35, no. 3, pp. 407-429, May-June 2009.
   - The SuDoku Puzzle as a Satisfiability Problem
 --->
 
-**Dec 14th: Final exam (closed book)** 
+**Dec 14th (Mon) 10:30-11:45 AM : Final exam (closed book)** 
 
