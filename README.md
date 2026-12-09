@@ -210,5 +210,5 @@ IEEE Trans. on Software Engineering vol. 35, no. 3, pp. 407-429, May-June 2009.
   - The SuDoku Puzzle as a Satisfiability Problem
 --->
 
-**Dec 14th (Mon) 10:30-11:45 AM : Final exam (closed book)** 
+- **Dec 14th (Mon) 10:30-11:45 AM : Final exam (closed book)** 
 
