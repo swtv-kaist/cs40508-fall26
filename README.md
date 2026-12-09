@@ -188,20 +188,20 @@ IEEE Trans. on Software Engineering vol. 35, no. 3, pp. 407-429, May-June 2009.
 - Dec 2: [System-level concolic testing: Busybox application examples through CROWN](5-concolic-testing/lec35-printf-grep-vi-system-testing-v3.pptx) [[pdf]](5-concolic-testing/lec35-printf-grep-vi-system-testing-v3.pdf)
 
 
-[Automated unit testing](5-concolic-testing/lec36.automated_unit_testing-v2.pptx) 
-[[pdf]](5-concolic-testing/lec36.automated_unit_testing-v2.pdf)
+- Dec 7: [Automated unit testing](5-concolic-testing/lec36.automated_unit_testing-v2.pptx)[[pdf]](5-concolic-testing/lec36.automated_unit_testing-v2.pdf)
 
 - Homework 6: [Automated testing of TCAS by applying CROWN (due Dec 10)](https://klms.kaist.ac.kr/mod/assign/view.php?id=1310359)
 
-- Dec 7: [Unit-level concolic testing: Busybox ls example](5-concolic-testing/lec37-ls-unit-testing-v4.pptx) [[pdf]](5-concolic-testing/lec37-ls-unit-testing-v4.pdf)
+- Dec 9: [Unit-level concolic testing: Busybox ls example](5-concolic-testing/lec37-ls-unit-testing-v4.pptx) [[pdf]](5-concolic-testing/lec37-ls-unit-testing-v4.pdf)
 
   - [Automated Unit Testing of Large Industrial Embedded Software using Concolic Testing](5-concolic-testing/lec38-conbol.pptx) [[pdf]](5-concolic-testing/lec38-conbol.pdf)  [ASE'13 paper] [[Movie (40 min)]](https://drive.google.com/file/d/10DaVUtSZGJiHhHKe-abez7C3XuFQxoBx/view?usp=share_link)
   
   - [Concolic Testing for High Test Coverage and Reduced Human Effort in Automotive Industry](5-concolic-testing/lec39-ICSE19-MAIST-rev18.pptx) [[pdf]](5-concolic-testing/lec39-ICSE19-MAIST-rev18.pdf)  [ICSE'19 paper] [[Movie (35min)]](https://drive.google.com/file/d/1G2j92qvfJBkPvIiBIklYE2EWjadEYIiW/view?usp=share_link)
 
-- Dec 9: Advanced Automated Unit Testing and Q&A for the final exam
+<!---  Dec 9: Advanced Automated Unit Testing and Q&A for the final exam
   - Extended Unit Testing
   - Synthesizing a System Test from Unit Tests 
+--->
 
 <!---
 ### Part IV: Testing/Verification Engine - SAT/SMT Solver
